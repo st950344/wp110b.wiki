@@ -1,5 +1,4 @@
 # STYLE
-*[Style]
 設定樣式
 ## Color 顏色  
 表示方法

@@ -49,7 +49,6 @@
 ```
 [失敗時名稱](網址)
 ```
-
 ### 圖片
 ```
 ![失敗時名稱](圖片網址)
@@ -59,9 +58,15 @@
 ![picture](https://github.com/st950344/wp110b/raw/master/picture/Markdown/4_picture.jpg)
 引用內部圖片
 
-
-
 ![picture2](https://github.com/st950344/wp110b/raw/master/picture/Markdown/5_picture2.jpg)
+### 錨點
+在網頁中尋找關鍵字並導向目標位置。
+```
+[失敗時名稱](網址#目標)
+```
+![link](https://github.com/st950344/wp110b/raw/master/picture/Markdown/6_link.jpg)
+
+
 # 參考網站
 [CSDN](https://blog.csdn.net/ZM_Yang/article/details/105617607)  
 [IT人](https://iter01.com/28904.html)  

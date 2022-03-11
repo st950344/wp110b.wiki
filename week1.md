@@ -1,5 +1,3 @@
-* [Style](https://github.com/st950344/week1/wiki/style)
-
 # STYLE
 設定樣式
 ## Color 顏色  

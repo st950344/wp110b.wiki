@@ -28,7 +28,29 @@
 ![list](https://github.com/st950344/wp110b/raw/master/picture/Markdown/2_list.jpg)
 > 不管如何都會接續下去。
 ### 無序列表
-
+```
++
++
++
+```
+```
+-
+-
+-
+```
+```
+*
+*
+*
+```
+![list-2](https://github.com/st950344/wp110b/raw/master/picture/Markdown/3_list-2.jpg)
+## 超連結
+### 圖片
+```
+![失敗時名稱](網址)
+```
+![picture](https://github.com/st950344/wp110b/raw/master/picture/Markdown/4_picture.jpg)
+![picture2](https://github.com/st950344/wp110b/raw/master/picture/Markdown/5_picture2.jpg)
 # 參考網站
 [CSDN](https://blog.csdn.net/ZM_Yang/article/details/105617607)  
 [IT人](https://iter01.com/28904.html)  

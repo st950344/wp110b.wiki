@@ -22,4 +22,3 @@
     * [合併儲存格](https://github.com/st950344/wp110b/wiki/week1#合併儲存格)
     * [特殊填色方式](https://github.com/st950344/wp110b/wiki/week1#特殊填色方式)
     * [colgroup](https://github.com/st950344/wp110b/wiki/week1#colgroup)
-* [test](https://github.com/st950344/wp110b/wiki/week1#background-color)

@@ -25,7 +25,7 @@
 
 
 ## unify
-[markdown](https://github.com/st950344/wp110b/wiki/markdown) 
+[Markdown](https://github.com/st950344/wp110b/wiki/markdown) 
 * [語法](https://github.com/st950344/wp110b/wiki/markdown#語法)
     * [標題](https://github.com/st950344/wp110b/wiki/markdown#標題)
     * [段落](https://github.com/st950344/wp110b/wiki/markdown#段落)

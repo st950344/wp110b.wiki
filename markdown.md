@@ -75,6 +75,56 @@
 ![link2](https://github.com/st950344/wp110b/raw/master/picture/Markdown/7_link2.jpg)
 > 有縮排功能。
 
+## 表格
+```
+|標題1|標題2|標題3|
+|:-:|:-:|:-:|
+|內文1|內文2|內文3|
+|內文4|內文5|內文6|
+```
+```
+|標題1|標題2|標題3|
+|---|---|---|
+|內文1|內文2|內文3|
+|內文4|內文5|內文6|
+```
+![table](https://github.com/st950344/wp110b/raw/master/picture/Markdown/8_table.jpg)
+
+## 引文
+```
+>
+>>
+>>>
+```
+![citation](https://github.com/st950344/wp110b/raw/master/picture/Markdown/9_add.jpg)
+
+## 水平分線
+```
+
+---
+```
+> --- 上方需空白
+![line](https://github.com/st950344/wp110b/raw/master/picture/Markdown/10_line.jpg)
+
+## 方塊
+程式碼輸入區。  
+此區域不會用markdown語法進行讀取，可以保留原先程式碼。
+用```來包圍程式碼的始末。
+
+## 強調
+### 斜體
+```
+*文字*
+```
+### 粗體
+```
+**文字**
+```
+### 斜體+粗體
+```
+***文字***
+```
+![emphasize](https://github.com/st950344/wp110b/raw/master/picture/Markdown/11_emphasize.jpg)
 
 # 參考網站
 [CSDN](https://blog.csdn.net/ZM_Yang/article/details/105617607)  

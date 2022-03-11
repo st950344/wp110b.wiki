@@ -65,6 +65,14 @@
 [失敗時名稱](網址#目標)
 ```
 ![link](https://github.com/st950344/wp110b/raw/master/picture/Markdown/6_link.jpg)
+> 若搜尋詞有空格，用-代替。
+> 無論文中搜尋詞是否為大寫，#後方一律小寫。
+```
+* [失敗時名稱](網址#目標)
+    * [失敗時名稱](網址#目標)
+```
+![link2](https://github.com/st950344/wp110b/raw/master/picture/Markdown/7_link2.jpg)
+> 有縮排功能。
 
 
 # 參考網站

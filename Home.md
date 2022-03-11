@@ -8,4 +8,4 @@
 3. [Markdown](markdown)
 
 ## 課程
-+ [week1](https://github.com/st950344/wp110b/raw/master/course/week1_HTML.md)
++ [course](https://github.com/st950344/wp110b/raw/master/course)

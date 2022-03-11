@@ -1,1 +1,1 @@
-* [Style](https://github.com/st950344/wp110b/raw/master/course/week1_HTML.md)
+* [Style](https://github.com/st950344/week1)

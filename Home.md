@@ -6,6 +6,6 @@
 [course](https://github.com/st950344/wp110b/raw/master/course)
 
 ## 統整
-1. [HTML](html)
-2. [CSS](css)
+1. [HTML](HTML)
+2. [CSS](CSS)
 3. [Markdown](markdown)

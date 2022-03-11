@@ -3,7 +3,7 @@
 筆記內所附的所有程式碼，我可以再三保證都是親自書寫。頂多參考一下W3School的內文要打甚麼。
 
 ## 課程
-+ [course](https://github.com/st950344/wp110b/raw/master/course)
+[course](https://github.com/st950344/wp110b/raw/master/course)
 
 ## 統整
 1. [HTML](html)

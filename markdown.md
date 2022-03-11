@@ -1,5 +1,6 @@
 # 建置環境
 1. 
+
 # 語法
 ## 標題
 ```
@@ -10,6 +11,23 @@
    ...
 ```
 ![title](https://github.com/st950344/wp110b/raw/master/picture/Markdown/1_title.jpg)
+## 段落
+有時無法正常分段，則須「兩個空格+enter」來達成目的。
+## 列表
+### 有序列表
+```
+1.
+2.
+3.
+```
+```
+1.
+1.
+1.
+```
+![list](https://github.com/st950344/wp110b/raw/master/picture/Markdown/2_list.jpg)
+> 不管如何都會接續下去。
+### 無序列表
 
 # 參考網站
 [CSDN](https://blog.csdn.net/ZM_Yang/article/details/105617607)  

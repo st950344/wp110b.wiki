@@ -43,13 +43,24 @@
 *
 *
 ```
-![list-2](https://github.com/st950344/wp110b/raw/master/picture/Markdown/3_list-2.jpg)
+![list-2](https://github.com/st950344/wp110b/raw/master/picture/Markdown/3_list2.jpg)
 ## 超連結
+### 網站
+```
+[失敗時名稱](網址)
+```
+
 ### 圖片
 ```
-![失敗時名稱](網址)
+![失敗時名稱](圖片網址)
 ```
+引用網路圖片
+
 ![picture](https://github.com/st950344/wp110b/raw/master/picture/Markdown/4_picture.jpg)
+引用內部圖片
+
+
+
 ![picture2](https://github.com/st950344/wp110b/raw/master/picture/Markdown/5_picture2.jpg)
 # 參考網站
 [CSDN](https://blog.csdn.net/ZM_Yang/article/details/105617607)  

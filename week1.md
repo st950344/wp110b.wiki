@@ -397,3 +397,24 @@ t_:hover{
 </body>
 </html>
 ```
+![class](https://github.com/st950344/wp110b/raw/master/picture/week1/31_class.jpg)
+### margin 
+定義一個區域(border)的外邊界距離。
+
+格式
++ margin:上 右 下 左;
++ margin:上&下 左&右;
++ margin:上 左&右 下;
++ margin:四個邊具有相同値;
+
+比較
+||margin|padding|spacing|
+|:-:|:-:|:-:|:-:|
+|用途|外距|內距|表格單格與邊框距離|
+|能否在表格使用|N|Y|Y|
+|能否在區域使用|Y|Y|N|
+
+![margin/padding](https://github.com/st950344/wp110b/raw/master/picture/week1/w3school_border.jpg)  
+> *圖片引用自W3School*
+
+# ID

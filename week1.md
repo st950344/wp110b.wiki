@@ -343,4 +343,57 @@ t_:hover{
 ```
 ![cologroup](https://github.com/st950344/wp110b/raw/master/picture/week1/28_cologroup.jpg)
 
-# 
+# LIST
+建立清單。
+## Unordered list
+```
+<ul>
+  <li>內容一</li>
+  <li>內容二</li>
+</ul>
+```
+## Ordered list
+```
+<ol>
+  <li>內容一</li>
+  <li>內容二</li>
+</ol>
+```
+## Description list
+```
+<dl>
+  <dt>主題一</dt>
+  <dd>內文一</dd>
+  <dt>主題二</dt>
+  <dd>內文二</dd>
+</dl>
+```
+![list](https://github.com/st950344/wp110b/raw/master/picture/week1/30_list.jpg)
+
+# BORDER & INLINE
+區塊元素(border element)和嵌入式元素(inline element)的比較。
+|border|inline|
+|:-:|:-:|
+|區塊式|嵌入式|
+|用一方塊包裹住內容。|直接嵌入裡面。*默認跟著文字走。*|
+|```<p></p>``` ```<div></div>```|```<span></span>```|
+> 可藉由css改造成彼此。
+
+# CLASSES
+常用於搭配css屬性。
+```
+<html>
+<head>
+<style>
+  .名稱 {
+    樣式(css)
+}
+</head>
+
+<body>
+<區塊元素 class="名稱">
+	內容
+</區塊元素>
+</body>
+</html>
+```

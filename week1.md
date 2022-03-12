@@ -326,6 +326,7 @@ t_:nth-child(even/odd){
 }
 </style>
 ```
+![zebra](https://github.com/st950344/wp110b/raw/master/picture/week1/29_zebra.jpg)
 ### hoverable
 根據滑鼠移動而產生顏色。
 ```

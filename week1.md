@@ -418,3 +418,33 @@ t_:hover{
 > *圖片引用自W3School*
 
 # ID
+**唯一定位**特定元素。
+```
+<html>
+<head>
+<style>
+#名稱 {
+    樣式(css)
+}
+</head>
+
+<body>
+<區塊元素 id="名稱">
+	內容
+</區塊元素>
+</body>
+</html>
+```
+![id](https://github.com/st950344/wp110b/raw/master/picture/week1/32_id.jpg)  
+
+定位方法
+||一般定位|class|id|
+|:-:|:-:|:-:|:-:|
+|使用方法|都不加|.|#|
+|個數|多個|多個|一個|
+
+# IFRAME
+在網頁內部開啟新的視窗。
+```
+<iframe scr="網址" style="border:?px 樣式 顏色;" title="標題">
+```

@@ -293,14 +293,14 @@ table,th,td{
 數值越大，越圓。
 ### padding
 內部物件與單格邊框距離。
-### spacing
-單格與整個表格邊框的距離。
 
 格式
 + padding:上 右 下 左;
 + padding:上&下 左&右;
 + padding:上 左&右 下;
 + padding:四個邊具有相同値;
+### spacing
+單格與整個表格邊框的距離。
 ## Table width
 ```
 <table style="?%">...</table>

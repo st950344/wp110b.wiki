@@ -393,7 +393,7 @@ t_:hover{
 
 <body>
 <區塊元素 class="名稱">
-	內容
+    內容
 </區塊元素>
 </body>
 </html>
@@ -431,7 +431,7 @@ t_:hover{
 
 <body>
 <區塊元素 id="名稱">
-	內容
+    內容
 </區塊元素>
 </body>
 </html>
@@ -459,3 +459,29 @@ t_:hover{
 |```<img src="images/picture.jpg">```|子資料夾。（images在目前資料夾底下，其內部有 picture.jpg）|
 |```<img src="/images/picture.jpg">```|從根目錄開始的資料夾。|
 |```<img src=".../picture.jpg">```|上一層資料夾。|
+
+# HEAD
+預設資源區域。
+```
+<body>
+    <title>網頁頁籤顯示文字</title>
+    <meta charset="UTF-8">
+    <meta name="屬性" content="對應屬性的內容">
+    <meta http-equiv="refresh" content="?(秒/次)">
+    <base href="相對路徑基礎網頁" target="限制">
+</body>
+```
+### meta
+用來描述網站內容、編碼方式、關鍵字等。
++ charset  告知瀏覽器**編碼方式**，避免亂碼產生。HTML主要用UTF-8編碼。
+### meta name
+用來告知搜尋引擎本網頁的基本資訊。
+```
+<meta name="keywords" content="關鍵字">
+<meta name="description" content="描述">
+<meta name="author" content="作者名稱">
+<meta name="generator" content="編輯器名稱">
+<meta name="copyright" content="版權歸屬">
+<meta name="distribution" content="發佈地區">
+<meta name="viewport" content="width=device-width,initial-scale=1.0"> <!--為了能跨平台正常顯示用-->
+```

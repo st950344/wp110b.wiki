@@ -127,9 +127,9 @@
 relative URLs
 + 直接輸入檔案名稱 or 輸入根目錄  
 + ***！限制！ 相同網站才可使用***
-+ 多於補充在[FILE PATHS](https://github.com/st950344/wp110b/wiki/week1#file-paths)
 
 ![URLs](https://github.com/st950344/wp110b/raw/master/picture/week1/17_URLs.jpg)  
+> 多於補充在[FILE PATHS](https://github.com/st950344/wp110b/wiki/week1#file-paths)
 
 **二.  mail**  
 按下超連結時，具有寄送郵件的功能。
@@ -452,7 +452,7 @@ t_:hover{
 ```
 ![iframe](https://github.com/st950344/wp110b/raw/master/picture/week1/33_iframe.jpg) 
 
-#FILE PATHS
+# FILE PATHS
 |路徑|picture.jpg 的位置|
 |:-:|:-:|
 |```<img src="picture.jpg">```|目前資料夾。|

@@ -127,6 +127,7 @@
 relative URLs
 + 直接輸入檔案名稱 or 輸入根目錄  
 + ***！限制！ 相同網站才可使用***
++ 多於補充在[FILE PATHS](https://github.com/st950344/wp110b/wiki/week1#file-paths)
 
 ![URLs](https://github.com/st950344/wp110b/raw/master/picture/week1/17_URLs.jpg)  
 
@@ -446,5 +447,15 @@ t_:hover{
 # IFRAME
 在網頁內部開啟新的視窗。
 ```
-<iframe scr="網址" style="border:?px 樣式 顏色;" title="標題">
+<iframe src="網址" height="?" width="?" title="標題"></iframe>
+<iframe src="網址" style="border:?px 樣式 顏色; height:?px; width:?px;" title="標題"></iframe>
 ```
+![iframe](https://github.com/st950344/wp110b/raw/master/picture/week1/33_iframe.jpg) 
+
+#FILE PATHS
+|路徑|picture.jpg 的位置|
+|:-:|:-:|
+|```<img src="picture.jpg">```|目前資料夾。|
+|```<img src="images/picture.jpg">```|子資料夾。（images在目前資料夾底下，其內部有 picture.jpg）|
+|```<img src="/images/picture.jpg">```|從根目錄開始的資料夾。|
+|```<img src=".../picture.jpg">```|上一層資料夾。|

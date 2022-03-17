@@ -26,7 +26,7 @@
     * [unordered list](https://github.com/st950344/wp110b/wiki/week1#unordered-list)
     * [ordered list](https://github.com/st950344/wp110b/wiki/week1#ordered-list)
     * [description list](https://github.com/st950344/wp110b/wiki/week1#description-list)
-* [Border&Inline](https://github.com/st950344/wp110b/wiki/week1#border-&-inline)
+* [Border&Inline](https://github.com/st950344/wp110b/wiki/week1#border&inline)
 * [Classes](https://github.com/st950344/wp110b/wiki/week1#classes)
 * [Id](https://github.com/st950344/wp110b/wiki/week1#id)
 * [Iframe](https://github.com/st950344/wp110b/wiki/week1#iframe)

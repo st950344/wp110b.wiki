@@ -81,6 +81,7 @@ HTML頁面的根元素。
 </pre>
 ```
 > 等寬字體  
+
 ![paragraph](https://github.com/st950344/wp110b/raw/master/picture/week1/37_paragraph.jpg)
 
 # STYLE

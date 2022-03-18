@@ -18,6 +18,7 @@
 </body>
 </html>
 ```
+![introduction](https://github.com/st950344/wp110b/raw/master/picture/week1/34_introduction.jpg)  
 ### !DOCTYPE html
 表示本頁面是由**HTML5**所編成。
 > DOCTYPE 表文件類型。告訴瀏覽器本頁面的HTML是用什麼版本的標籤語言所編成。
@@ -50,8 +51,6 @@ HTML頁面的根元素。
 圖片。
 > src 導入的圖片所在位址  
 
-![introduction](https://github.com/st950344/wp110b/raw/master/picture/week1/34_introduction.jpg)  
-
 # HEADING
 ```
 <h1>標題一</h1>
@@ -62,6 +61,7 @@ HTML頁面的根元素。
 ![heading](https://github.com/st950344/wp110b/raw/master/picture/week1/36_heading.jpg)
 
 # PARAGRAPH
+![paragraph](https://github.com/st950344/wp110b/raw/master/picture/week1/37_paragraph.jpg)
 ## 內文
 ```
 <p>內文</p>
@@ -81,8 +81,6 @@ HTML頁面的根元素。
 </pre>
 ```
 > 等寬字體  
-
-![paragraph](https://github.com/st950344/wp110b/raw/master/picture/week1/37_paragraph.jpg)
 
 # STYLE
 設定樣式

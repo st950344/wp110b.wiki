@@ -1,5 +1,87 @@
 # INTRODUCTION
+```
+<!DOCTYPE html>
+<html lang="語言">
+<head>
+<title>頁籤顯示名稱</title>
+</head>
 
+<body>
+<h1>標題</h1>
+<p>內文</p>
+<a href="超連結網址">顯示名稱</a>
+<br>
+<img src="圖片位置">
+</body>
+</html>
+```
+### !DOCTYPE html
+表示本頁面是由**HTML5**所編成。
+> DOCTYPE 表文件類型。告訴瀏覽器本頁面的HTML是用什麼版本的標籤語言所編成。
+### html
+HTML頁面的根元素。
+### lang
+設定頁面中所有文字的語言。  
+
+常見語言種類
++ en 英文
++ en-US 英文(美國)
++ zh-Hant 繁體中文
++ zh-Hans 簡體中文
+### head
+放置HTML頁面自身訊息的區域。
+### title
+本頁面標題。主要是頁籤所看到的名稱。
+### body
+主要程式區，內含所有要**顯示**在本頁面的內容。
+### h1
+標題，具有粗體和大字體的特性。
+### p
+一般內文，正常字體。
+### a
+超連結。
+> href 超連結導向網址
+### br
+換行。
+### img
+圖片。
+> src 導入的圖片所在位址  
+
+![introduction](https://github.com/st950344/wp110b/raw/master/picture/week1/34_introduction.jpg)  
+
+![introduction-2](https://github.com/st950344/wp110b/raw/master/picture/week1/35_introduction-2.jpg)
+> 引用自W3School
+
+# HEADING
+```
+<h1>標題一</h1>
+<h2>標題二</h2>
+<h3>標題三</h3>
+...
+```
+![heading](https://github.com/st950344/wp110b/raw/master/picture/week1/36_heading.jpg)
+
+# PARAGRAPH
+## 內文
+```
+<p>內文</p>
+```
+## 分隔線
+```
+<hr>
+```
+## 換行
+```
+<br>
+```
+## 固定格式
+```
+<pre>
+  要保持原本編排方式的內文
+</pre>
+```
+> 等寬字體  
+![paragraph](https://github.com/st950344/wp110b/raw/master/picture/week1/37_paragraph.jpg)
 
 # STYLE
 設定樣式

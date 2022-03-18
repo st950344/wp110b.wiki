@@ -1,4 +1,7 @@
 # INTRODUCTION
+![introduction-2](https://github.com/st950344/wp110b/raw/master/picture/week1/35_introduction-2.jpg)
+> 引用自W3School
+
 ```
 <!DOCTYPE html>
 <html lang="語言">
@@ -48,9 +51,6 @@ HTML頁面的根元素。
 > src 導入的圖片所在位址  
 
 ![introduction](https://github.com/st950344/wp110b/raw/master/picture/week1/34_introduction.jpg)  
-
-![introduction-2](https://github.com/st950344/wp110b/raw/master/picture/week1/35_introduction-2.jpg)
-> 引用自W3School
 
 # HEADING
 ```

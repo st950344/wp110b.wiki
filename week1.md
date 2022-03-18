@@ -333,7 +333,6 @@ relative URLs
 </body>
 ```
 ![table](https://github.com/st950344/wp110b/raw/master/picture/week1/27_table.jpg)
-> 統整圖
 
 ### capation
 表格標題。

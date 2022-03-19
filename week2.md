@@ -79,6 +79,7 @@ details未展開時所顯示的標題名稱。
 &#符號的Unicode碼;
 &#x符號的Unicode碼(16進位);
 ```
+![entities](https://github.com/st950344/wp110b/raw/master/picture/week2/3_entities.jpg)
 ## 空白
 ```
 &nbsp;
@@ -138,7 +139,6 @@ details未展開時所顯示的標題名稱。
 &Beta;
 &#914;
 ```
-![entities](https://github.com/st950344/wp110b/raw/master/picture/week2/3_entities.jpg)
 
 # FORMS
 ```

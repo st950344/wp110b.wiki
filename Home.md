@@ -3,7 +3,7 @@
 筆記內所有範例（截圖）皆本人親自code出來。
 ```
 
-[?](week_addition)
+[?](week2_addition)
 
 # 課程筆記
 ### [week1_0218](week1)  

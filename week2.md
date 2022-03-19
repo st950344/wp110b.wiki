@@ -27,7 +27,9 @@
 ```
 ![layout](https://github.com/st950344/wp110b/raw/master/picture/week2/1_layout.jpg)
 
+## Composition
 ![layout-2](https://github.com/st950344/wp110b/raw/master/picture/week2/w3school_layout.gif)
+> 引用自W3School
 ### header
 本文的標題。
 ### nav
@@ -38,4 +40,19 @@
 ### article
 內文區。本文的內容。
 ### aside
-與本文無關的補充。
+與本文無關的補充。  
+主要的表現方式為側邊欄或標註框。
+### footer
+頁尾。  
+常用來顯示作者、版權、聯絡方式等資訊。
+### details
+一個可展開的補充區。
+### summary
+details未展開時所顯示的標題名稱。
+## Div vs Section vs Article
+|名稱|div|section|article|
+|:-:|:-:|:-:|:-:|
+|語義|無|具有主題性|完整結構、獨立文本|
+|用途|樣式化|大綱|文章|
+
+# 

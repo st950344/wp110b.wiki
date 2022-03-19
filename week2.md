@@ -191,7 +191,7 @@ details未展開時所顯示的標題名稱。
 ```
 ![number](https://github.com/st950344/wp110b/raw/master/picture/week2/15_number.jpg)
 
-## ELEMENT
+## Element
 ### select
 + 單選
 ```

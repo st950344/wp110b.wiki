@@ -39,7 +39,13 @@
 * [Id](https://github.com/st950344/wp110b/wiki/week1#id)
 * [Iframe](https://github.com/st950344/wp110b/wiki/week1#iframe)
 * [File paths](https://github.com/st950344/wp110b/wiki/week1#file-paths)
-* [Head](https://github.com/st950344/wp110b/wiki/week1#head)
+* [Head](https://github.com/st950344/wp110b/wiki/week1#head)  
+
+[Week2](https://github.com/st950344/wp110b/wiki/week2)  
+
+*HTML*
+
+*ADDITION*
 
 
 ## unify

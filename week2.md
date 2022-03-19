@@ -138,6 +138,39 @@ details未展開時所顯示的標題名稱。
 &Beta;
 &#914;
 ```
-![entities](https://github.com/st950344/wp110b/raw/master/picture/week2/3_entities.jpg)\
+![entities](https://github.com/st950344/wp110b/raw/master/picture/week2/3_entities.jpg)
 
-# 
+# FORMS
+```
+<form action="回傳輸入資訊的網頁(.php)">
+    <label for="此label的id名稱">顯示文字</label>
+    <input type="格式">
+</form>
+```
+## 格式
+### 文字方塊
+```
+<input type="text" id="對應label for" name="主題">
+```
+![form-text](https://github.com/st950344/wp110b/raw/master/picture/week2/4_form-text.jpg)
+### 選項(唯一)
+```
+<input type="radio" id="對應label for" name="主題" value="對應顯示的的文字">
+```
+![form-radio](https://github.com/st950344/wp110b/raw/master/picture/week2/5_form-radio.jpg)
+### 選項(多選)
+```
+<input type="checkbox" id="對應label for" name="主題" value="對應顯示的的文字">
+```
+![form-checkbox](https://github.com/st950344/wp110b/raw/master/picture/week2/6_form-checkbox.jpg)
+### 提交按鈕
+```
+<input type="submit" value="方塊顯示名稱">
+```
+![form-submit](https://github.com/st950344/wp110b/raw/master/picture/week2/7_form-submit.jpg)
+### 按鈕
+```
+<input type="button" value="方塊顯示名稱" onclink="要執行的function名稱">
+```
+> 通常與JavaScript一起用
+

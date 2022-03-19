@@ -147,34 +147,108 @@ details未展開時所顯示的標題名稱。
     <input type="格式">
 </form>
 ```
-## 格式
-### 文字方塊
+## Input type
+### text
+文字方塊。
 ```
 <input type="text" id="對應label for" name="主題">
 ```
 ![form-text](https://github.com/st950344/wp110b/raw/master/picture/week2/4_form-text.jpg)
-### 選項_圓點
-常用於單選。
+### password
 ```
-<input type="radio" id="對應label for" name="主題" value="對應顯示的的文字">
+<input type="password" id="對應label for" name="主題">
+```
+### radio
+選項(圓點)，常用於單選。
+```
+<input type="radio" id="對應label for" name="主題" value="傳出值">
 ```
 ![form-radio](https://github.com/st950344/wp110b/raw/master/picture/week2/5_form-radio.jpg)
 > name相同只能單選。
-### 選項_勾選
-常用於多選。
+### checkbox
+選項(勾選)，常用於多選。
 ```
-<input type="checkbox" id="對應label for" name="主題" value="對應顯示的的文字">
+<input type="checkbox" id="對應label for" name="主題" value="傳出值">
 ```
 ![form-checkbox](https://github.com/st950344/wp110b/raw/master/picture/week2/6_form-checkbox.jpg)
 > name不同能多選。
-### 提交按鈕
+### submit
+提交按鈕。
 ```
-<input type="submit" value="方塊顯示名稱">
+<input type="submit" value="傳出值(按鈕顯示名稱)">
 ```
 ![form-submit](https://github.com/st950344/wp110b/raw/master/picture/week2/7_form-submit.jpg)
-### 按鈕
+### range
+(數字)拉條。
 ```
-<input type="button" value="方塊顯示名稱" onclink="要執行的function名稱">
+<input type="range" id="名稱" name="名稱" value="預設值">
+```
+![range](https://github.com/st950344/wp110b/raw/master/picture/week2/14_range.jpg)
+### number
+(數字)上下鍵。
+```
+<input type="number" id="名稱" name="名稱" value="預設值">
+```
+![number](https://github.com/st950344/wp110b/raw/master/picture/week2/15_number.jpg)
+
+## ELEMENT
+### select
++ 單選
+```
+<select id="對應label for" name="主題">
+    <option value="傳出值">選擇名稱</option>
+</select>
+```
+![select](https://github.com/st950344/wp110b/raw/master/picture/week2/8_select.jpg)
++ 多選
+```
+<select id="對應label for" name="主題" size="選格數量" multiple>
+    <option value="傳出值">選擇名稱</option>
+</select>
+```
+![select-2](https://github.com/st950344/wp110b/raw/master/picture/week2/9_select-2.jpg)
+### textarea
+大文字框。
+```
+<textarea name="主題" rows="列" cols="欄">預設文字</textarea>
+<textarea name="主題" style="width:?px; height=:?px;">預設文字</textarea>
+```
+![textarea](https://github.com/st950344/wp110b/raw/master/picture/week2/10_textarea.jpg)
+### button
+按鈕。
+```
+<button type="button" onclick="alert('顯示文字')">按鈕顯示名稱</button>
+```
+![button](https://github.com/st950344/wp110b/raw/master/picture/week2/11_button.jpg)
+```
+<input type="button" value="傳出值(按鈕顯示名稱)" onclink="點選後執行的function名稱">
 ```
 > 通常與JavaScript一起用
+### fieldset
+欄位集合。
+```
+<fieldset>
+<legend>標題</legend>
+</fieldset>
+```
+![fieldset](https://github.com/st950344/wp110b/raw/master/picture/week2/12_fieldset.jpg)
+### datalist
+選擇框可輸入(搜尋)亦可選擇。
+```
+<form>
+<input list="名稱" name="主題">
+<datalist id="對應input list的名稱">
+    <option value="傳出值(列表顯示名稱)">
+</datalist>
+</form>
+```
+![datalist](https://github.com/st950344/wp110b/raw/master/picture/week2/13_datalist.jpg)
+### output
+輸出，常與JavaScript結合。
+```
+<觸發地點 oninput="function">
+<output name="未知數(結果)" for="id名稱(與哪些欄位的id有關)"></output>
+```
+> for中若有多個id，用空白隔開。
+
 

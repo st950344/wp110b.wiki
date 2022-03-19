@@ -153,16 +153,20 @@ details未展開時所顯示的標題名稱。
 <input type="text" id="對應label for" name="主題">
 ```
 ![form-text](https://github.com/st950344/wp110b/raw/master/picture/week2/4_form-text.jpg)
-### 選項(唯一)
+### 選項_圓點
+常用於單選。
 ```
 <input type="radio" id="對應label for" name="主題" value="對應顯示的的文字">
 ```
 ![form-radio](https://github.com/st950344/wp110b/raw/master/picture/week2/5_form-radio.jpg)
-### 選項(多選)
+> name相同只能單選。
+### 選項_勾選
+常用於多選。
 ```
 <input type="checkbox" id="對應label for" name="主題" value="對應顯示的的文字">
 ```
 ![form-checkbox](https://github.com/st950344/wp110b/raw/master/picture/week2/6_form-checkbox.jpg)
+> name不同能多選。
 ### 提交按鈕
 ```
 <input type="submit" value="方塊顯示名稱">

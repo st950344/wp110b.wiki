@@ -55,4 +55,87 @@ details未展開時所顯示的標題名稱。
 |語義|無|具有主題性|完整結構、獨立文本|
 |用途|樣式化|大綱|文章|
 
-# 
+# RESPONSIVE
+頁面在不同裝置時顯示不同的版面。
+## Viewport
+```
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+```
+
+# COMPUTERCODE
+顯示程式碼。
+```
+<code>
+    程式碼
+</code>
+```
+![computercode](https://github.com/st950344/wp110b/raw/master/picture/week2/2_computercode.jpg)
+> 可搭配```<pre></pre>```進行換行
+
+# ENTITIES
+特殊字元或符號。
+```
+&代號;
+&#符號的Unicode碼;
+&#x符號的Unicode碼(16進位);
+```
+## 空白
+```
+&nbsp;
+&#160;
+```
+## 大小於
+```
+&gt;
+&#62;
+
+&lt;
+&#60;
+```
+## And
+```
+&amp;
+&#38;
+```
+## 字串符號
+```
+&quot;
+&#34;
+```
+## 字元符號
+```
+&apos;
+&#39;
+```
+## 版權符號
+```
+&copy;
+&#169;
+```
+## 歐元
+```
+&euro;
+&#8364;
+&#x20AC;
+```
+## For all
+```
+&forall;
+&#8704;
+```
+## 空集合
+```
+&empty;
+&#8709;
+```
+## Alpha
+```
+&Alpha;
+&#913;
+```
+## Beta
+```
+&Beta;
+&#914;
+```
+![entities](https://github.com/st950344/wp110b/raw/master/picture/week2/3_entities.jpg)

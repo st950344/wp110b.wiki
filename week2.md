@@ -158,6 +158,7 @@ details未展開時所顯示的標題名稱。
 ```
 <input type="password" id="對應label for" name="主題">
 ```
+![password](https://github.com/st950344/wp110b/raw/master/picture/week2/16_password.jpg)
 ### radio
 選項(圓點)，常用於單選。
 ```

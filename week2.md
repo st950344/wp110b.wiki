@@ -72,8 +72,8 @@ details未展開時所顯示的標題名稱。
 ![computercode](https://github.com/st950344/wp110b/raw/master/picture/week2/2_computercode.jpg)
 > 可搭配```<pre></pre>```進行換行
 
-# ENTITIES
-特殊字元或符號。
+# ENTITIES & SYMBOLS
+特殊字元、符號、表情。
 ```
 &代號;
 &#符號的Unicode碼;
@@ -138,4 +138,6 @@ details未展開時所顯示的標題名稱。
 &Beta;
 &#914;
 ```
-![entities](https://github.com/st950344/wp110b/raw/master/picture/week2/3_entities.jpg)
+![entities](https://github.com/st950344/wp110b/raw/master/picture/week2/3_entities.jpg)\
+
+# 

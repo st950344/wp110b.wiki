@@ -142,7 +142,7 @@ details未展開時所顯示的標題名稱。
 
 # FORMS
 ```
-<form action="回傳輸入資訊的網頁(.php)">
+<form action="回傳輸入資訊的網頁(.php)" method="表單發送方式">
     <label for="此label的id名稱">顯示文字</label>
     <input type="格式">
 </form>
@@ -151,7 +151,7 @@ details未展開時所顯示的標題名稱。
 ### text
 文字方塊。
 ```
-<input type="text" id="對應label for" name="主題">
+<input type="text" id="對應label for" name="主題" maxlength="最大輸入數" size="顯示寬度">
 ```
 ![form-text](https://github.com/st950344/wp110b/raw/master/picture/week2/4_form-text.jpg)
 ### password
@@ -175,11 +175,17 @@ details未展開時所顯示的標題名稱。
 ![form-checkbox](https://github.com/st950344/wp110b/raw/master/picture/week2/6_form-checkbox.jpg)
 > name不同能多選。
 ### submit
-提交按鈕。
++ 提交按鈕
 ```
 <input type="submit" value="傳出值(按鈕顯示名稱)">
 ```
 ![form-submit](https://github.com/st950344/wp110b/raw/master/picture/week2/7_form-submit.jpg)
++ 改變提交圖片
+```
+<input type="image" src="圖片地址" alt="錯誤時顯示文字" width="?" height="?">
+```
+![submit-image](https://github.com/st950344/wp110b/raw/master/picture/week2/23_img.jpg)
+
 ### reset
 回到原來input中設定的value。
 ```
@@ -308,5 +314,31 @@ details未展開時所顯示的標題名稱。
 <output name="未知數(結果)" for="id名稱(與哪些欄位的id有關)"></output>
 ```
 > for中若有多個id，用空白隔開。
-
+## Attribute
+### maxlength
+輸入數值最大長度。  (text)
+### step
+遞增/減數值。  (number)
+### max & min
+最大最小值。  (deta、number)
+###  pattern
+正規表達式。  
+```
+<改變區域 pattern="[限制字元]{字元個數}">
+```
+常用表示方式
++ ```*``` 任意次數
++ ```+``` 至少一個
++ ```\.``` ```[.]``` 任何字
+### placeorder
+顯示提示字樣。
+### list
+和datalist的id搭配，成為可選擇亦可輸入的選單。
+### require
+此區域一定要輸入才能送出。
+### autofocus
+游標初始顯示位置(在哪個輸入區)。
+### autocomplete
+on/off。
+是否顯示過去曾經輸入過的資訊。
 

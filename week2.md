@@ -199,6 +199,7 @@ details未展開時所顯示的標題名稱。
 ```
 ![number](https://github.com/st950344/wp110b/raw/master/picture/week2/15_number.jpg)
 ### color
+顏色選擇方塊。
 ```
 <input type="color" id="名稱" name="主題" value="預設值">
 ```

@@ -226,6 +226,18 @@ details未展開時所顯示的標題名稱。
 <input type="email" id="對應label for" name="主題">
 ```
 ![email](https://github.com/st950344/wp110b/raw/master/picture/week2/20_email.jpg)
+### tel
+輸入區僅能輸入電話。不可輸入文字。
+```
+<input type="tel" id="對應label for" name="主題" placeholder="(顯示)預設值" pattern="(格式設定)[數字範圍]{數字個數}" required>
+```
+![telephone](https://github.com/st950344/wp110b/raw/master/picture/week2/22_tel.jpg)
+> 若數字個數有多種可能，則用逗號隔開。```pattern="[0-9]{2,3}-[0-9]{4}-[0-9]{2,4}"```
+### url
+輸入區僅能輸入網址。
+```
+<input type="email" id="對應label for" name="主題">
+```
 ### file
 出現選擇檔案的按鈕。
 ```
@@ -237,6 +249,8 @@ details未展開時所顯示的標題名稱。
 ```
 <input type="file" id="對應label for" name="主題" value="值">
 ```
+
+
 ## Element
 ### select
 + 單選

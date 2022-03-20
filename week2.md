@@ -358,6 +358,8 @@ on/off來控制。
 自動播放。
 ### autoplay muted
 自動播放但靜音。
+### loop
+循環播放。
 
 # AUDIO
 嵌入音檔。
@@ -368,30 +370,20 @@ on/off來控制。
 ```
 ![audio](https://github.com/st950344/wp110b/raw/master/picture/week2/25_audio.jpg)
 
-# PLUG-IN
-插件。
-```
-<object width="?" height="?" date="網址"></object>
-```
-
 # YOUTUBE
 ```
 <iframe width="?" height="?" src="網址和播放控制"></iframe>
 ```
 ![YouTube](https://github.com/st950344/wp110b/raw/master/picture/week2/26_youtube.jpg)
-## 播放控制
-由0/1來控制。*0為無，1為有。*
-### controls
-是否顯示播放器。
-### autoplay
-自動播放
-### autoplay muted
-自動播放但靜音。
+> 由0/1來控制。*0為無，1為有。*
+
+> autoplay muted  ```autoplay=1&mute=1```
+
+# PLUG-IN
+插件。
 ```
-autoplay=1&mute=1
+<object width="?" height="?" date="網址"></object>
 ```
-### loop
-循環播放。
 
 # CANVAS
 與JavaScript配合可達成動畫的效果。

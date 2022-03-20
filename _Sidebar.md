@@ -69,9 +69,8 @@
 * [Video](https://github.com/st950344/wp110b/wiki/week2#video)
     * [播放控制](https://github.com/st950344/wp110b/wiki/week2#播放控制)
 * [Audio](https://github.com/st950344/wp110b/wiki/week2#audio)
-* [Plug-in](https://github.com/st950344/wp110b/wiki/week2#plug-in)
 * [YouTube](https://github.com/st950344/wp110b/wiki/week2#youtube)
-    * [播放控制](https://github.com/st950344/wp110b/wiki/week2#播放控制)
+* [Plug-in](https://github.com/st950344/wp110b/wiki/week2#plug-in)
 * [Canvas](https://github.com/st950344/wp110b/wiki/week2#canvas)
 * [SVG](https://github.com/st950344/wp110b/wiki/week2#sxg)
 

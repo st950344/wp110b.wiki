@@ -334,7 +334,6 @@ details未展開時所顯示的標題名稱。
 顯示提示字樣。
 ### list
 和datalist的id搭配，成為可選擇亦可輸入的選單。  
-
 ### require
 此區域一定要輸入才能送出。
 ### autofocus

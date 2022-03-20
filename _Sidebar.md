@@ -1,7 +1,7 @@
-## course
-[Week1](https://github.com/st950344/wp110b/wiki/week1)  
+# COURSE
 
-*HTML*
+## [Week1](https://github.com/st950344/wp110b/wiki/week1)  
+### *HTML*
 * [Introduction](https://github.com/st950344/wp110b/wiki/week1#introduction)
 * [Heading](https://github.com/st950344/wp110b/wiki/week1#heading)
 * [Paragraph](https://github.com/st950344/wp110b/wiki/week1#paragraph)

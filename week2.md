@@ -349,4 +349,53 @@ on/off來控制。
 顯示複雜圖形。  
 HTML的向量繪圖元件。
 
-# 
+# VIDEO
+嵌入影片。
+```
+<video width="?" height="?" 播放控制>
+<source src="影音網址" type="影音的MIME格式、編碼方式">
+</video>
+```
+![video](https://github.com/st950344/wp110b/raw/master/picture/week2/24_video.jpg)
+> 藉由多source來提供瀏覽器無法播放時的替用方案。
+## 播放控制
+### controls
+添加則可給用戶控制播放、進度條、幀數等。
+### autoplay
+自動播放。
+### autoplay muted
+自動播放但靜音。
+
+# AUDIO
+嵌入音檔。
+```
+<audio 播放控制>
+<source src="音檔網址" type="音檔的MIME格式、編碼方式">
+</video>
+```
+![audio](https://github.com/st950344/wp110b/raw/master/picture/week2/25_audio.jpg)
+
+# PLUG-IN
+插件。
+```
+<object width="?" height="?" date="網址"></object>
+```
+
+# YOUTUBE
+```
+<iframe width="?" height="?" src="網址和播放控制"></iframe>
+```
+![YouTube](https://github.com/st950344/wp110b/raw/master/picture/week2/26_youtube.jpg)
+## 播放控制
+由0/1來控制。*0為無，1為有。*
+### controls
+是否顯示播放器。
+### autoplay
+自動播放
+### autoplay muted
+自動播放但靜音。
+```
+autoplay=1&mute=1
+```
+### loop
+循環播放。

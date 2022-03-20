@@ -41,9 +41,8 @@
 * [File paths](https://github.com/st950344/wp110b/wiki/week1#file-paths)
 * [Head](https://github.com/st950344/wp110b/wiki/week1#head)  
 
-[Week2](https://github.com/st950344/wp110b/wiki/week2)  
-
-*HTML*
+## [Week2](https://github.com/st950344/wp110b/wiki/week2)  
+### *HTML*
 * [Layout](https://github.com/st950344/wp110b/wiki/week2#layout)
     * [composition](https://github.com/st950344/wp110b/wiki/week2#composition)
     * [Div vs Section vs Article](https://github.com/st950344/wp110b/wiki/week2#div-vs-section-vs-article)
@@ -75,8 +74,8 @@
 * [SVG](https://github.com/st950344/wp110b/wiki/week2#sxg)
 
 
-## unify
-[Markdown](https://github.com/st950344/wp110b/wiki/markdown) 
+### UNIFY
+## [Markdown](https://github.com/st950344/wp110b/wiki/markdown) 
 * [語法](https://github.com/st950344/wp110b/wiki/markdown#語法)
     * [標題](https://github.com/st950344/wp110b/wiki/markdown#標題)
     * [段落](https://github.com/st950344/wp110b/wiki/markdown#段落)

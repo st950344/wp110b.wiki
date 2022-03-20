@@ -342,13 +342,6 @@ details未展開時所顯示的標題名稱。
 on/off來控制。  
 是否顯示過去曾經輸入過的資訊。  
 
-# CANVAS
-與JavaScript配合可達成動畫的效果。
-
-# SVG
-顯示複雜圖形。  
-HTML的向量繪圖元件。
-
 # VIDEO
 嵌入影片。
 ```
@@ -399,3 +392,10 @@ autoplay=1&mute=1
 ```
 ### loop
 循環播放。
+
+# CANVAS
+與JavaScript配合可達成動畫的效果。
+
+# SVG
+顯示複雜圖形。  
+HTML的向量繪圖元件。

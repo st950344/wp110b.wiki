@@ -179,6 +179,12 @@ details未展開時所顯示的標題名稱。
 <input type="submit" value="傳出值(按鈕顯示名稱)">
 ```
 ![form-submit](https://github.com/st950344/wp110b/raw/master/picture/week2/7_form-submit.jpg)
+### reset
+回到原來input中設定的value。
+```
+<input type="reset" value="傳出值(按鈕顯示名稱)">
+```
+![reset](https://github.com/st950344/wp110b/raw/master/picture/week2/17_reset.jpg)
 ### range
 (數字)拉條。
 ```
@@ -191,6 +197,27 @@ details未展開時所顯示的標題名稱。
 <input type="number" id="名稱" name="名稱" value="預設值">
 ```
 ![number](https://github.com/st950344/wp110b/raw/master/picture/week2/15_number.jpg)
+### color
+```
+<input type="color" id="名稱" name="主題" value="預設值">
+```
+![color](https://github.com/st950344/wp110b/raw/master/picture/week2/18_color.jpg)
+> RGB、HSL、16進位皆可以設定。
+### date
++ 一般選擇日期
+```
+<input type="date" id="對應label for" name="主題">
+```
++ 預設最小/大值
+```
+<input type="date" id="對應label for" name="主題" min="年-月-日">
+<input type="date" id="對應label for" name="主題" max="年-月-日">
+```
++ 輸入日期和時間
+```
+<input type="datetime-local" id="對應label for" name="主題">
+```
+![date](https://github.com/st950344/wp110b/raw/master/picture/week2/19_date.jpg)
 
 ## Element
 ### select

@@ -249,8 +249,6 @@ details未展開時所顯示的標題名稱。
 ```
 <input type="file" id="對應label for" name="主題" value="值">
 ```
-
-
 ## Element
 ### select
 + 單選

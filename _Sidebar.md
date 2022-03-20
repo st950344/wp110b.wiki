@@ -70,7 +70,7 @@
     * [播放控制](https://github.com/st950344/wp110b/wiki/week2#播放控制)
 * [Audio](https://github.com/st950344/wp110b/wiki/week2#audio)
 * [YouTube](https://github.com/st950344/wp110b/wiki/week2#youtube)
-* [Plug-in](https://github.com/st950344/wp110b/wiki/week2#plug-in)
+* [Plug-In](https://github.com/st950344/wp110b/wiki/week2#plug-in)
 * [Canvas](https://github.com/st950344/wp110b/wiki/week2#canvas)
 * [SVG](https://github.com/st950344/wp110b/wiki/week2#sxg)
 

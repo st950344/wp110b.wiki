@@ -371,6 +371,7 @@ on/off來控制。
 ![audio](https://github.com/st950344/wp110b/raw/master/picture/week2/25_audio.jpg)
 
 # YOUTUBE
+嵌入YouTube影片。
 ```
 <iframe width="?" height="?" src="網址和播放控制"></iframe>
 ```

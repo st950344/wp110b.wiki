@@ -310,7 +310,7 @@ details未展開時所顯示的標題名稱。
 ### output
 輸出，常與JavaScript結合。
 ```
-<觸發地點 oninput="function">
+<改變地點 oninput="function">
 <output name="未知數(結果)" for="id名稱(與哪些欄位的id有關)"></output>
 ```
 > for中若有多個id，用空白隔開。

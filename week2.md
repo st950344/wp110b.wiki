@@ -155,6 +155,7 @@ details未展開時所顯示的標題名稱。
 ```
 ![form-text](https://github.com/st950344/wp110b/raw/master/picture/week2/4_form-text.jpg)
 ### password
+密碼，以圓點來隱藏輸入內容。
 ```
 <input type="password" id="對應label for" name="主題">
 ```
@@ -194,7 +195,7 @@ details未展開時所顯示的標題名稱。
 ### number
 (數字)上下鍵。
 ```
-<input type="number" id="名稱" name="名稱" value="預設值">
+<input type="number" id="名稱" name="名稱" min="最小值" max="最大值" step="增減一次的數值" value="預設值">
 ```
 ![number](https://github.com/st950344/wp110b/raw/master/picture/week2/15_number.jpg)
 ### color
@@ -218,7 +219,23 @@ details未展開時所顯示的標題名稱。
 <input type="datetime-local" id="對應label for" name="主題">
 ```
 ![date](https://github.com/st950344/wp110b/raw/master/picture/week2/19_date.jpg)
-
+### email
+輸入區僅能輸入郵件地址。
+```
+<input type="email" id="對應label for" name="主題">
+```
+![email](https://github.com/st950344/wp110b/raw/master/picture/week2/20_email.jpg)
+### file
+出現選擇檔案的按鈕。
+```
+<input type="file" id="對應label for" name="主題">
+```
+![file](https://github.com/st950344/wp110b/raw/master/picture/week2/21_file.jpg)
+### hidden
+隱藏想要回傳給伺服器但不想顯示出來的物件。
+```
+<input type="file" id="對應label for" name="主題" value="值">
+```
 ## Element
 ### select
 + 單選

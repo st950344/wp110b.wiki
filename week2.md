@@ -235,7 +235,7 @@ details未展開時所顯示的標題名稱。
 ### tel
 輸入區僅能輸入電話。不可輸入文字。
 ```
-<input type="tel" id="對應label for" name="主題" placeholder="(顯示)預設值" pattern="(格式設定)[數字範圍]{數字個數}" required>
+<input type="tel" id="對應label for" name="主題" placeholder="(顯示)預設值" pattern="(格式設定)[數字範圍]{數字個數}">
 ```
 ![telephone](https://github.com/st950344/wp110b/raw/master/picture/week2/22_tel.jpg)
 > 若數字個數有多種可能，則用逗號隔開。```pattern="[0-9]{2,3}-[0-9]{4}-[0-9]{2,4}"```
@@ -342,3 +342,4 @@ details未展開時所顯示的標題名稱。
 on/off。
 是否顯示過去曾經輸入過的資訊。
 
+# 

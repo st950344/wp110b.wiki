@@ -170,6 +170,8 @@ table,th,td{ 樣式; }
 ```
 選擇器{ position: 值; }
 ```
+![position](https://github.com/st950344/wp110b/raw/master/picture/week6/position.png)
+> 引用至 https://www.csssolid.com/css-position.html
 + static 默認值
 + relative 相對位置
 + absolute 絕對定位，會被拉動

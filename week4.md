@@ -92,7 +92,11 @@ class：將不同元素綁定同類別，可重複。
 + fixed 背景不因為滑鼠滾動而改變
 + local 背景跟著滑鼠滾動而改變
 ## Shorthand
-所有樣式可全部統整成一行。
+可省略書寫。
+```
+選擇器{ background: 樣式; }
+```
+
 
 # BORDERS
 邊線。
@@ -108,3 +112,48 @@ class：將不同元素綁定同類別，可重複。
 + ridge 浮雕線2
 
 ![border-style](https://github.com/st950344/wp110b/raw/master/picture/week4/5_border-style.jpg)
+## Width
+邊線寬度。
+```
+選擇器{ border-width: 數值px; }
+```
++ thick 厚的寬度
+## Color
+```
+選擇器{ border-color: 顏色或色碼; }
+```
+## Sides
+每個方向的邊線可各自設定。
+```
+選擇器{ border-方向-style:值; }
+```
+## Shorthand
+可省略書寫。
+```
+選擇器{ border: 樣式; }
+```
+
+# MARGINS
+外部到邊框的距離。
+```
+選擇器{ margin:數值px; }
+```
+> 會搭配```<div></div>```使用。
+
+![margins](https://github.com/st950344/wp110b/raw/master/picture/week4/6_margins.jpg)
+## Collapse
+```
+選擇器{ border-collapse:值; }
+```
++ collapse 用同一個邊框(長度不會疊加)
++ separate 默认值。邊框各自獨立
+
+# PADDING
+內部到邊框的距離。
+```
+選擇器{ padding:數值px; }
+```
+> 會搭配```<div></div>```使用。
+
+![padding](https://github.com/st950344/wp110b/raw/master/picture/week4/7_padding.jpg)
+

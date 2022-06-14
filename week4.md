@@ -40,4 +40,7 @@ class：將不同元素綁定同類別，可重複。
 ```
 * { 屬性:值; }
 ```
-全部元素都套用。
+全部元素都套用。  
+
+![syntax](https://github.com/st950344/wp110b/raw/master/picture/week4/2_syntax.jpg)
+

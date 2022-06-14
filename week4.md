@@ -63,7 +63,7 @@ class：將不同元素綁定同類別，可重複。
 > 勿用 ```//註解//``` 來表示。
 
 # BACKGROUND
-## Color_bg
+## Color
 ```
 選擇器{ background-color: 顏色或色碼; }
 ```
@@ -91,7 +91,7 @@ class：將不同元素綁定同類別，可重複。
 ```
 + fixed 背景不因為滑鼠滾動而改變
 + local 背景跟著滑鼠滾動而改變
-## Shorthand_bg
+## Shorthand
 可省略書寫。
 ```
 選擇器{ background: 樣式; }
@@ -118,7 +118,7 @@ class：將不同元素綁定同類別，可重複。
 選擇器{ border-width: 數值px; }
 ```
 + thick 厚的寬度
-## Color_bd
+## Color
 ```
 選擇器{ border-color: 顏色或色碼; }
 ```
@@ -127,7 +127,7 @@ class：將不同元素綁定同類別，可重複。
 ```
 選擇器{ border-方向-style:值; }
 ```
-## Shorthand_bd
+## Shorthand
 可省略書寫。
 ```
 選擇器{ border: 樣式; }

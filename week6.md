@@ -44,7 +44,9 @@ border外的線。
 + lowercase 全部小寫
 + capitalize 全部單字的首位字母大寫
 ## Spacing
-字寬。
+字寬。  
+
+![spacing](https://github.com/st950344/wp110b/raw/master/picture/week6/5_spacing.jpg)
 ```
 選擇器{ text-indent: 數值px; }
 ```
@@ -57,3 +59,40 @@ border外的線。
 選擇器{ line-height: 數值px; }
 ```
 字高。兩句子之間的上下間隔。
+## Shadow
+陰影。
+```
+選擇器{ text-shadow: 右 下 顏色; }
+```
+
+# FONT
+字體。  
+> 若要使用外部字體，需引入link。
+## Family
+字型。
+```
+選擇器{ font-family: 字體; }
+```
+> 可設一整組，可作為替換。
+## Style
+樣式。
+```
+選擇器{ font-style: 值; }
+```
++ normal 正常
++ italic 斜體
++ bold 粗體
+## Size
+字體大小。
+```
+選擇器{ font-size: 值; }
+```
++ px 
++ em m字母的幾倍大小
++ % 比預設大小大多少%
+## Shorthand
+```
+選擇器{ font: 樣式; }
+```
+
+# ICON

@@ -131,3 +131,32 @@ ol{ list-style-type: 值: }
 + upper-roman 羅馬數字
 + lower-alpha 英文小寫
 
+# TABLE
+```
+table,th,td{ 樣式; }
+```
+![table](https://github.com/st950344/wp110b/raw/master/picture/week6/7_table.jpg)
+> 常與border配合。
+## Responsive
+使表格能跟頁面一起伸縮。
+```
+<div style="overflow-x:auto;">
+<table>
+...
+</table>
+</div>
+```
+
+# DISPLAY
+```
+選擇器{ display: 值; }
+```
++ none 不顯示
++ block 區塊顯示，會換行。
++ inline 不會換行。
+
+# MAXWIDTH
+最大寬度。
+```
+選擇器{ max-width: 數值px; }
+```

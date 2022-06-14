@@ -170,12 +170,13 @@ table,th,td{ 樣式; }
 ```
 選擇器{ position: 值; }
 ```
-![position](https://github.com/st950344/wp110b/raw/master/picture/week6/position.png)
-> 引用至 https://www.csssolid.com/css-position.html
 + static 默認值
 + relative 相對位置
 + absolute 絕對定位，會被拉動
-+ fixed 固定於頁面某處不再更動，無論怎麼滑動頁面皆不動
++ fixed 固定於頁面某處不再更動，無論怎麼滑動頁面皆不動  
+
+![position](https://github.com/st950344/wp110b/raw/master/picture/week6/position.png)
+> 引用至 https://www.csssolid.com/css-position.html
 
 # INDEX
 圖層。

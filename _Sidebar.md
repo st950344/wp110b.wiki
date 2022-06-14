@@ -111,3 +111,7 @@
 * [參考網站](https://github.com/st950344/wp110b/wiki/markdown#參考網站)
 
 ## [Git](https://github.com/st950344/wp110b/wiki/git) 
+* [專案下載](https://github.com/st950344/wp110b/wiki/git#專案下載)
+* [刪除檔案](https://github.com/st950344/wp110b/wiki/git#刪除隱藏檔案)
+* [上傳檔案](https://github.com/st950344/wp110b/wiki/git#上傳檔案)
+* [切換資料夾](https://github.com/st950344/wp110b/wiki/git#切換資料夾)

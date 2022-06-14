@@ -1,4 +1,5 @@
 # INTRODUCTION
+css基本簡介。
 ```
 <html>
 <head>
@@ -18,8 +19,10 @@ p {
 ![introduction](https://github.com/st950344/wp110b/raw/master/picture/week4/1_introduction.jpg)
 ### style
 css的基本設置區域。
+> 若重複設置樣式，以最後被設定的為主。
 
 # SYNTAX
+常見語法。
 ```
 標記 { 屬性:值; }
 標記,標記 { 屬性:值; }
@@ -44,3 +47,10 @@ class：將不同元素綁定同類別，可重複。
 
 ![syntax](https://github.com/st950344/wp110b/raw/master/picture/week4/2_syntax.jpg)
 
+# LINK
+使用外部檔案來美化HTML。
+```
+<link rel="當前文檔和超連結文檔之間的關係" href="引入css的檔案名稱">
+```
+> ```rel="stylesheet"```
+帶入文檔放在同一層資料夾底下。

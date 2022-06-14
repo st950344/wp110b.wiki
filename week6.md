@@ -96,3 +96,38 @@ border外的線。
 ```
 
 # ICON
+```
+<html>
+<head>
+<script src="網址" crossorigin="憑證設定"></script>
+</head>
+<body>
+<i class="對應名稱"></i>
+</body>
+</html>
+```
+> fontawesone為常用網站。
+
+> 用第四版較優，第五版有授權問題。
+
+# LINK
+```
+a:link{ 沒被點擊; }
+a:visit{ 被點擊後; }
+a:hover{ 滑鼠放在上方; }
+a:link{ 正被選著; }
+```
+
+# LIST
+![list](https://github.com/st950344/wp110b/raw/master/picture/week6/6_list.jpg)
+```
+ul{ list-style-type: 值: }
+```
++ circle 圓形
++ square 方形
+```
+ol{ list-style-type: 值: }
+```
++ upper-roman 羅馬數字
++ lower-alpha 英文小寫
+

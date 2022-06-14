@@ -175,3 +175,20 @@ table,th,td{ 樣式; }
 + absolute 絕對定位，會被拉動
 + fixed 固定於頁面某處不再更動，無論怎麼滑動頁面皆不動
 
+# INDEX
+圖層。
+```
+選擇器{ z-index: 數值; }
+```
+> 數字越大越前面。
+
+# OVERFLOW
+字超過頁面的處理方式。
+```
+選擇器{ overflow: 值; }
+```
+![overflow](https://github.com/st950344/wp110b/raw/master/picture/week6/8_overflow.jpg)
++ visible 仍可見
++ hidden 刪去
++ scroll 卷軸
++ auto 不希望永遠都有卷軸時使用

@@ -21,7 +21,8 @@ css的基本設置區域。
 > 若重複設置樣式，以最後被設定的為主。
 
 # SYNTAX
-語法。
+語法。  
+
 ![syntax](https://github.com/st950344/wp110b/raw/master/picture/week4/2_syntax.jpg)
 ```
 標記 { 屬性:值; }

@@ -160,3 +160,18 @@ table,th,td{ 樣式; }
 ```
 選擇器{ max-width: 數值px; }
 ```
+||width|max-width|
+|:-:|:-:|:-:|
+|簡介|絕對寬度|最大寬度|
+|是否會超出頁面|Y|N|
+
+# POSITION
+定位方式。
+```
+選擇器{ position: 值; }
+```
++ static 默認值
++ relative 相對位置
++ absolute 絕對定位，會被拉動
++ fixed 固定於頁面某處不再更動，無論怎麼滑動頁面皆不動
+

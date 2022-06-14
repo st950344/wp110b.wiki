@@ -8,3 +8,52 @@
 <botton>按鈕內容</botton>
 ```
 ![button](https://github.com/st950344/wp110b/raw/master/picture/week6/1_button.jpg)
+
+# OUTLINE
+border外的線。  
+
+![outline](https://github.com/st950344/wp110b/raw/master/picture/week6/2_outline.jpg)
+# TEXT
+## Alignment
+對列方式。
+```
+選擇器{ text-align: 值; }
+```
++ center 置中
++ left 靠左
++ right 靠右  
+
+![alignment](https://github.com/st950344/wp110b/raw/master/picture/week6/3_alignment.jpg)
+> 可利用div將全部物件包起來，再利用此來全置中。
+## Decoration
+```
+選擇器{ text-decoration: 值; }
+```
++ overline 上標線
++ line-through 刪除線
++ underline 底線
++ none 無線  
+
+![decoration](https://github.com/st950344/wp110b/raw/master/picture/week6/4_decoration.jpg)
+## Transformation
+大小寫轉換。
+```
+選擇器{ text-transform: 值; }
+```
++ uppercase 全部大寫
++ lowercase 全部小寫
++ capitalize 全部單字的首位字母大寫
+## Spacing
+字寬。
+```
+選擇器{ text-indent: 數值px; }
+```
+字串與字串之間的寬度。
+```
+選擇器{ letter-spacing: 數值px; }
+```
+字元和字元之間的寬度。
+```
+選擇器{ line-height: 數值px; }
+```
+字高。兩句子之間的上下間隔。

@@ -136,7 +136,11 @@ class：將不同元素綁定同類別，可重複。
 # MARGINS
 外部到邊框的距離。
 ```
-選擇器{ margin:數值px; }
+選擇器{
+margin:數值px;
+margin:上 右 下 左;
+margin:上下 左右;
+}
 ```
 > 會搭配```<div></div>```使用。
 
@@ -151,9 +155,12 @@ class：將不同元素綁定同類別，可重複。
 # PADDING
 內部到邊框的距離。
 ```
-選擇器{ padding:數值px; }
+選擇器{ 
+padding:數值px;
+padding:上 左 下 右;
+padding:上左 下右;
+}
 ```
 > 會搭配```<div></div>```使用。
 
 ![padding](https://github.com/st950344/wp110b/raw/master/picture/week4/7_padding.jpg)
-

@@ -164,3 +164,7 @@ padding:上左 下右;
 > 會搭配```<div></div>```使用。
 
 ![padding](https://github.com/st950344/wp110b/raw/master/picture/week4/7_padding.jpg)
+
+# BOX MODEL
+![margin/padding](https://github.com/st950344/wp110b/raw/master/picture/week1/w3school_border.jpg)  
+> *圖片引用自W3School*

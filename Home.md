@@ -12,8 +12,7 @@
 ### [week5_0318](week5)  
 ### [week6_0325](week6)  
 ### [week7_0401](week7)  
-### [week8_0415](week8)  
-### [week9](week9)  
+### [week9_0415](week9)  
 ### [week10](week10)  
 
 # 總整理 

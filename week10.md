@@ -163,32 +163,32 @@ const 變數;
 ```
 
 # FUNCTION
-## Slice
+### slice
 取出從起點到終點的字串。
 ```
 字串.slice(起點,終點)
 ```
 ![slice](https://github.com/st950344/wp110b/raw/master/picture/week10/4_slice.jpg)
 > 可為負，即可倒數。
-## Substring
+### substring
 取出從起點到終點的字串。
 ```
 字串.substring(起點,終點)
 ```
 ![substring](https://github.com/st950344/wp110b/raw/master/picture/week10/5_substring.jpg)
 > 不可為負。
-## Substr
+### substr
 取出從起點開始算長度為所設值的字串。
 ```
 字串.substr(起點,長度)
 ```
 ![substr](https://github.com/st950344/wp110b/raw/master/picture/week10/6_substr.jpg)
-## Replace
+### replace
 將原字串取代為新字串。
 ```
 字串.replace("原字串","新字串")
 ```
-## Concat
+### concat
 連接兩字串。
 ```
 字串1.concat("連接方式",字串2)
@@ -196,37 +196,36 @@ const 變數;
 ```
 字串1 + 字串2+ 字串2
 ```
-## Trim
+### trim
 去除頭尾空白。
 ```
 字串.trim()()
 ```
-## Padstart
+### padstart
 在左邊補滿特定字元。
 ```
 字串.padStart(補滿到此長度,"字元")
 ```
 ![padstart](https://github.com/st950344/wp110b/raw/master/picture/week10/7_padstart.jpg)
-## Charat
+### charat
 取得第n個的字母。
 ```
 字串.charAt(n)
 ```
 > 取出字元。
-## Charcodeat
+### charcodeat
 取得第n個的字母的代碼。
 ```
 字串.charCodeAt(n)
 ```
 > 取出數字。
-## Split
+### split
 利用將字串轉為陣列。
 ```
 字串.split("分割的符號")
 ```
 ![split](https://github.com/st950344/wp110b/raw/master/picture/week10/8_split.jpg)
-
-## Indexof
+### indexof
 尋找字串，並印出其第一個字元所在的位置 (數字) 。
 ```
 字串.indexOf("欲尋找字串",從第幾位開始找)
@@ -238,54 +237,54 @@ const 變數;
 > 無法指定位置搜尋。
 
 # NUMBERS
-## 數字判斷
+### 數字判斷
 判斷是否為數字。
 ```
 isNaN(需判斷的變數)
 ```
 + NaN 錯誤，非數字
-## Infinity
+### Infinity
 正負無窮大。  
 大於2的1000次方 或 小於負2的1000次方。
-## Hex
+### hex
 十六進位寫法。
 ```
 0x數值
 ```
 > ```0xFF``` 即為255。
-## Tostring
+### tostring
 進位轉換。
 ```
 字串.toString(進位值)
 ```
-## Exponent
+### exponent
 次方。
 ```
 數字e次方數
 ```
 > 次方數可為負
-## Toexponential
+### toexponential
 轉為科學記號的樣式。
 ```
 字串.toExponential(小數點後位數)
 ```
 > 輸出：```_.小數點後位數e+0```
-## Precision
+### precision
 **js內僅有浮點數沒有整數。**  
 使用64位元雙精度浮點數。相當於```double```。
-## Tofixed
+### tofixed
 將浮點數的位數固定。
 ```
 字串.toFixed(小數點後位數)
 ```
 > 不滿則補0。
-## Toprecision
+### toprecision
 將浮點數的位數固定。
 ```
 字串.toPrecision(小數點後位數)
 ```
 > 就算不滿也不補0。
-## Valueof
+### valueof
 取得值。
 ```
 字串.valueOf()
@@ -293,7 +292,7 @@ isNaN(需判斷的變數)
 ```
 (計算式).valueOf()
 ```
-## Number
+### number
 轉為數字。
 ```
 Number(值)
@@ -302,13 +301,13 @@ Number(值)
 + ```Number(fault)``` 0
 + ```Number(new Date("1970-01-01"))``` 0，西元起始日
 + ```Number(new Date("1970-01-02"))``` 86400000 (毫秒)
-## Parseint
+### parseint
 將字串轉為數字。
 ```
 parseInt(字串)
 ```
 > 實際上仍為浮點數儲存。
-## Parsefloat
+### parsefloat
 將字串轉為浮點數。
 ```
 parseFloat(字串)
@@ -347,7 +346,7 @@ Array.from(陣列.keys())
 ## Value
 陣列(內容)值。
 
-# Typeof
+# TYPEOF
 回傳型態。  
 ```
 typeod 需判斷變數
@@ -359,17 +358,17 @@ typeod 需判斷變數
 > 正規表達式：object
 
 # MATH
-## Euler
+### euler
 尤拉數。2.71828...。
 ```
 Math.E
 ```
-## PI
+### pi
 圓周率。
 ```
 Math.PI
 ```
-## Sqrt
+### sqrt
 平方根。
 ```
 Math.SQRT數值
@@ -378,32 +377,32 @@ Math.SQRT數值
 ```
 Math.sqrt(數值)
 ```
-## Round
+### round
 四捨五入。
 ```
 Math.round(數值)
 ```
-## Ceil
+### ceil
 天花板函數。
 ```
 Math.ceil(數值)
 ```
-## Floor
+### floor
 地板函數。
 ```
 Math.floor(數值)
 ```
-## Pow
+### pow
 次方。
 ```
 Math.pow(數值,次方數)
 ```
-## Abs
+### abs
 絕對值。
 ```
 Math.abs(數值,次方數)
 ```
-## Random
+### random
 產生亂數。
 ```
 Math.random();

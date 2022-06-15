@@ -10,7 +10,7 @@
 網頁文件物件模型。  
 建立網頁時，已經成為一樹狀結構。各自都分割成物件。  
 ## QuerySelector
-取節點(群)。
+取節點(群)。較優。
 ```
 document.querySelector('節點')
 ```
@@ -23,7 +23,7 @@ document.querySelectorAll('節點群')
 ```
 document.getElementByID('id名稱')
 ```
-### name
+### tagname
 取得符合標記名稱的節點**群**。
 ```
 document.getElementsByTagName('標記')

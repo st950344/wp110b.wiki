@@ -1,6 +1,7 @@
 # ES6
 + [入門](https://es6.ruanyifeng.com/#docs/class)  
 + [Babel](https://babeljs.io/)  新語法轉換成舊語法的工具。
++ js為以原型為基礎(prototype-based)的物件導向。  
 + ```let```為新語法，優於```var```。
 ## 解構性賦值
 按照一定模式，从數組和對象中提取值，對變量進行賦值。
@@ -20,6 +21,8 @@ function Point(x, y) {
 }
 ```
 > 基礎類別
+
+> 建構函式  
 ## Compare
 ||Object|Class|
 |:-:|:-:|:-:|

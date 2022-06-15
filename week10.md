@@ -55,11 +55,11 @@ windows.alert(值);
 ```
 ![alert](https://github.com/st950344/wp110b/raw/master/picture/week10/1_alert.jpg)  
 ### console
-出現在console視窗。
+出現在console視窗。用於VScode。
 ```
 console.log(值)
 ```
-![console](https://github.com/st950344/wp110b/raw/master/picture/week10/2_console.jpg)  
+![console](https://github.com/st950344/wp110b/raw/master/picture/week10/2_console.jpg) 
 
 # VARIABLE
 變數宣告。
@@ -70,7 +70,7 @@ var 變數;
 ```
 let 變數;
 ```
-從宣告開始才可使用。
+宣告開始後才可使用。
 ```
 const 變數;
 ```
@@ -89,4 +89,69 @@ const 變數;
 /* 整段註解 */
 ```
 
+# EVENT
+```
+<元件 活動="jscode"></元件>
+```
+> ```<button onclick=""> </button>```
 
++ onclick 當滑鼠按下時
++ onmouseover 當滑鼠移到元件上時
++ onmouseover 當滑鼠離開元件時
++ onkeydown 當按下鍵盤時
++ onload 當網頁載入完畢時
+
+# STRING
+可用``` " " ``` 亦可用``` ' ' ```。
+## 特殊
+字串模板。
+```
+`字串`
+```
+![console2](https://github.com/st950344/wp110b/raw/master/picture/week10/3_console2.jpg) 
+## Compare
+判斷字串是否相等。
+```
+==
+```
+可成立條件：型態不相等，但值相等。
+```
+===
+```
+可成立條件：型態相等，且值亦相等。
+
+# SYMBOL
+### 單雙引號
+```
+\"
+\'
+```
+印出 ```"``` 與 ```'``` 。
+### 空白
+```
+\b
+```
+### 換行
+```
+\n
+```
+### 跳格
+```
+\t
+```
+水平跳格。
+```
+\v
+```
+垂直跳格。
+### 回到行首
+```
+\r
+```
+
+# FUNCTION
+## Slice
+取出從起點到終點的字串。
+```
+slice(起點,終點)
+```

@@ -3,6 +3,8 @@
 1. [JavaScript](https://kinmen6.com/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%9B%B8%E7%B1%8D/JavaScript/%E5%9F%BA%E7%A4%8E/syntax.md)
 2. ... -> 更多工具 -> 開發人員工具
 ## 基礎環境
+[Deno](https://deno.land/) + VScode *(以檔案管理員身分開啟)*  
+將指令複製貼上到終端機。
 
 
 # 宣告變數
@@ -167,6 +169,6 @@ var 變數 = function 函式名稱(變數1,變數2...){
 	return 回傳值給變數;
 }
 ```
-## 傳遞
+## Transport
 + 一般參數：call by value
 + 物件、陣列：call by address

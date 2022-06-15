@@ -40,12 +40,12 @@ if(判別式) throw Error('錯誤訊息')
 try{ 程式碼 }
 catch(error){ 錯誤時顯示 }
 ```
-
+> 善用以穩固程式。
 
 # NOTE
 1. ```for( let 陣列 of this.變數 )``` 取得陣列內容。
 1. ```for( let 陣列 in this.變數 )``` 取得陣列索引值。
+1. [科學計算套件](https://colab.research.google.com/?utm_source=scs-index)：使用python
 
 # 參考資料
 https://ithelp.ithome.com.tw/articles/10185583
-

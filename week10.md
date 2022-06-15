@@ -42,6 +42,11 @@ document.getElementById("節點").style.css樣式='值'
 
 # OUTPUT
 計算算式並輸出、印出文字。
+### innerHTML
+印在網頁上。
+```
+document.getElementById("節點").innerHTML=值
+```
 ### write
 計算算式。 
 ```
@@ -153,5 +158,63 @@ const 變數;
 ## Slice
 取出從起點到終點的字串。
 ```
-slice(起點,終點)
+字串.slice(起點,終點)
 ```
+![slice](https://github.com/st950344/wp110b/raw/master/picture/week10/4_slice.jpg)
+> 可為負，即可倒數。
+## Substring
+取出從起點到終點的字串。
+```
+字串.substring(起點,終點)
+```
+![substring](https://github.com/st950344/wp110b/raw/master/picture/week10/5_substring.jpg)
+> 不可為負。
+## Substr
+取出從起點開始算長度為所設值的字串。
+```
+字串.substr(起點,長度)
+```
+![substr](https://github.com/st950344/wp110b/raw/master/picture/week10/6_substr.jpg)
+## Replace
+將原字串取代為新字串。
+```
+字串.replace("原字串","新字串")
+```
+## Concat
+連接兩字串。
+```
+字串1.concat("連接方式",字串2)
+```
+```
+字串1 + 字串2+ 字串2
+```
+## Trim
+去除頭尾空白。
+```
+字串.trim()()
+```
+## Padstart
+在左邊補滿特定字元。
+```
+字串.padStart(補滿到此長度,"字元")
+```
+![padstart](https://github.com/st950344/wp110b/raw/master/picture/week10/7_padstart.jpg)
+## Charat
+取得第n個的字母。
+```
+字串.charAt(n)
+```
+> 取出字元。
+## Charcodeat
+取得第n個的字母的代碼。
+```
+字串.charCodeAt(n)
+```
+> 取出數字。
+## Split
+利用將字串轉為陣列。
+```
+字串.split("分割的符號")
+```
+![split](https://github.com/st950344/wp110b/raw/master/picture/week10/8_split.jpg)
+

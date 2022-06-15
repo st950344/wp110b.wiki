@@ -34,7 +34,9 @@ d.man={ name }
 > ```dict.p3.height``` undefined
 
 # NOTE
-1. 在終端機入```deno```即可以互動式輸入物件。  
+在終端機入```deno```即可以互動式輸入物件。  
 ![deno](https://github.com/st950344/wp110b/raw/master/picture/week9/1_deno.jpg)  
+![deno2](https://github.com/st950344/wp110b/raw/master/picture/week9/2_deno2.jpg) 
 
-![deno2](https://github.com/st950344/wp110b/raw/master/picture/week9/2_deno2.jpg)  
+# 練習網站
+ [ccc110](https://gitlab.com/ccc110/wp)

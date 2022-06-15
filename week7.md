@@ -174,3 +174,5 @@ var 變數 = function 函式名稱(變數1,變數2...){
 + 物件、陣列：call by address
 ## Note
 ![function](https://github.com/st950344/wp110b/raw/master/picture/week7/1_function.jpg)  
+
+![function2](https://github.com/st950344/wp110b/raw/master/picture/week7/2_function2.jpg)  

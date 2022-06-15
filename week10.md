@@ -298,7 +298,7 @@ isNaN(需判斷的變數)
 Number(值)
 ```
 + ```Number(true)``` 1
-+ ```Number(fault)``` 0
++ ```Number(false)``` 0
 + ```Number(new Date("1970-01-01"))``` 0，西元起始日
 + ```Number(new Date("1970-01-02"))``` 86400000 (毫秒)
 ### parseint

@@ -33,10 +33,23 @@ d.man={ name }
 
 > ```dict.p3.height``` undefined
 
+# 冒號
+為一個取物件函數。  
+用來設定印出樣式、計算等。
+```
+var 物件名稱{
+物件內容物
+函數名稱:function(){ ...this.物件內變數... }
+}
+```
+![print](https://github.com/st950344/wp110b/raw/master/picture/week9/3_print.jpg)
+> 通常會添加```this```表示此物件。
+
 # NOTE
-在終端機入```deno```即可以互動式輸入物件。  
+1. 在終端機入```deno```即可以互動式輸入物件。  
 ![deno](https://github.com/st950344/wp110b/raw/master/picture/week9/1_deno.jpg)  
 ![deno2](https://github.com/st950344/wp110b/raw/master/picture/week9/2_deno2.jpg) 
+2. ```$git pull origin master``` 更新
 
 # 練習網站
  [ccc110](https://gitlab.com/ccc110/wp)

@@ -34,3 +34,18 @@ document.getElementsByTagName('標記')
 ```
 document.getElementByClassName('class名稱')
 ```
+
+# INTERVAL
+### set
+每幾毫秒更新一次。
+```
+setInterval(函數,毫秒/次)
+```
+### clear
+停止更新。
+```
+clearInterval(id)
+```
+
+# CANVAS
+動畫製作的主要方式。

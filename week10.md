@@ -60,3 +60,33 @@ windows.alert(值);
 console.log(值)
 ```
 ![console](https://github.com/st950344/wp110b/raw/master/picture/week10/2_console.jpg)  
+
+# VARIABLE
+變數宣告。
+```
+var 變數;
+```
+下方宣告亦可以使用。
+```
+let 變數;
+```
+從宣告開始才可使用。
+```
+const 變數;
+```
+唯讀變數，不可更改。
+```
+變數;
+```
+全域變數。
+> 以逗號分隔多變數。
+
+> 最後一個分號可省略。
+
+# COMMENTS
+```
+// 整行註解
+/* 整段註解 */
+```
+
+

@@ -29,7 +29,7 @@ document.getElementByID('id名稱')
 document.getElementsByTagName('標記')
 ```
 > 複數。
-### name
+### class
 取得符合class名稱的節點**群**。
 ```
 document.getElementByClassName('class名稱')

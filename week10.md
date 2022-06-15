@@ -237,7 +237,7 @@ const 變數;
 ```
 > 無法指定位置搜尋。
 
-# MATH
+# NUMBERS
 ## 數字判斷
 判斷是否為數字。
 ```
@@ -315,6 +315,8 @@ parseFloat(字串)
 ```
 
 # ARRAY
+陣列。  
+內容可更動，但名稱不可變。
 ```
 const 陣列名稱 = { "內容1","內容2",... }
 ```
@@ -326,4 +328,71 @@ const 陣列名稱 = []
 ```
 ```
 const 陣列名稱 = new Array("內容1","內容2",...)
+```
+## Sort
+排序。
+```
+陣列.sort()
+```
+> 順序：數字->字母 *(比較第一個字母大小做排序)*
+## Keys
+陣列索引值。
+```
+陣列.keys()
+```
+### 印出索引值
+```
+Array.from(陣列.keys())
+```
+## Value
+陣列(內容)值。
+
+# Typeof
+回傳型態。  
+```
+typeod 需判斷變數
+```
+> 基本型態：number、string、brigint(大整數)、boolean、function
+
+> 陣列：object
+
+> 正規表達式：object
+
+# MATH
+## Euler
+尤拉數。2.71828...。
+```
+Math.E
+```
+## PI
+圓周率。
+```
+Math.PI
+```
+## Sqrt
+平方根。
+```
+Math.SQRT數值
+```
+> ```Math.SQRT1_2``` 1/2的平方根
+## Round
+四捨五入。
+```
+Math.round(數值)
+```
+## Ceil
+天花板函數。
+```
+Math.ceil(數值)
+```
+## floor
+地板函數。
+```
+Math.floor(數值)
+```
+
+# NOTE
+### 物件欄位名稱
+```
+Objects.keys(陣列)
 ```

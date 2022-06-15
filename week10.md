@@ -375,6 +375,9 @@ Math.PI
 Math.SQRT數值
 ```
 > ```Math.SQRT1_2``` 1/2的平方根
+```
+Math.sqrt(數值)
+```
 ## Round
 四捨五入。
 ```
@@ -390,6 +393,22 @@ Math.ceil(數值)
 ```
 Math.floor(數值)
 ```
+## Pow
+次方。
+```
+Math.pow(數值,次方數)
+```
+## Abs
+絕對值。
+```
+Math.abs(數值,次方數)
+```
+## Random
+產生亂數。
+```
+Math.random();
+```
+> 介於0~1之間。
 
 # NOTE
 ### 物件欄位名稱

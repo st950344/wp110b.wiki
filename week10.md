@@ -114,6 +114,11 @@ const 變數;
 `字串`
 ```
 ![console2](https://github.com/st950344/wp110b/raw/master/picture/week10/3_console2.jpg) 
+> 可添加變數
+
+> 可換行
+
+> 可遷入運算式、函數等
 ## Compare
 判斷字串是否相等。
 ```
@@ -218,3 +223,90 @@ const 變數;
 ```
 ![split](https://github.com/st950344/wp110b/raw/master/picture/week10/8_split.jpg)
 
+## Indexof
+尋找字串，並印出其第一個字元所在的位置 (數字) 。
+```
+字串.indexOf("欲尋找字串",從第幾位開始找)
+```
+> 無法做正規表達式的搜尋。
+```
+字串.search("欲尋找字串")
+```
+> 無法指定位置搜尋。
+
+# MATH
+## 數字判斷
+判斷是否為數字。
+```
+isNaN(需判斷的變數)
+```
++ NaN 錯誤，非數字
+## Infinity
+正負無窮大。  
+大於2的1000次方 或 小於負2的1000次方。
+## Hex
+十六進位寫法。
+```
+0x數值
+```
+> ```0xFF``` 即為255。
+## Tostring
+進位轉換。
+```
+字串.toString(進位值)
+```
+## Exponent
+次方。
+```
+數字e次方數
+```
+> 次方數可為負
+## Toexponential
+轉為科學記號的樣式。
+```
+字串.toExponential(小數點後位數)
+```
+> 輸出：```_.小數點後位數e+0```
+## Precision
+**js內僅有浮點數沒有整數。**  
+使用64位元雙精度浮點數。相當於```double```。
+## Tofixed
+將浮點數的位數固定。
+```
+字串.toFixed(小數點後位數)
+```
+> 不滿則補0。
+## Toprecision
+將浮點數的位數固定。
+```
+字串.toPrecision(小數點後位數)
+```
+> 就算不滿也不補0。
+## Valueof
+取得值。
+```
+字串.valueOf()
+```
+```
+(計算式).valueOf()
+```
+## Number
+轉為數字。
+```
+Number(值)
+```
++ ```Number(true)``` 1
++ ```Number(fault)``` 0
++ ```Number(new Date("1970-01-01"))``` 0，西元起始日
++ ```Number(new Date("1970-01-02"))``` 86400000 (毫秒)
+## Parseint
+將字串轉為數字。
+```
+parseInt(字串)
+```
+> 實際上仍為浮點數儲存。
+## Parsefloat
+將字串轉為浮點數。
+```
+parseFloat(字串)
+```

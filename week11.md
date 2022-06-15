@@ -49,3 +49,6 @@ clearInterval(id)
 
 # CANVAS
 動畫製作的主要方式。
+
+# 期中報告
+[Phaser](https://phaser.io/)

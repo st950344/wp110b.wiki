@@ -385,7 +385,7 @@ Math.round(數值)
 ```
 Math.ceil(數值)
 ```
-## floor
+## Floor
 地板函數。
 ```
 Math.floor(數值)

@@ -3,7 +3,7 @@
 [Week1](https://github.com/st950344/wp110b/wiki/week1)  
 [Week2](https://github.com/st950344/wp110b/wiki/week2)  
 
-## Css
+## CSS
 [Week4](https://github.com/st950344/wp110b/wiki/week4)  
 [Week6](https://github.com/st950344/wp110b/wiki/week6)  
 

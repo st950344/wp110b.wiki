@@ -28,10 +28,14 @@ document.querySelectorAll('選擇器');  /*全選*/
 > 選擇器可為```.class```、```#id```、```一般的tag```。
 
 # 正規表達式
-印特殊字元時使用。
+比對字串樣式用。
 ```
-/ 正規表達式 /
+let 變數 = / 正規表達式 /
 ``` 
+![正規表達式](https://github.com/st950344/wp110b/raw/master/picture/week10/1_regex.jpg)
+> 通常與```字串.match(變數)```一起使用。
+
+
 ### 跳開字元
 印出無法直接印出的字元用。
 ```
@@ -63,6 +67,7 @@ document.querySelectorAll('選擇器');  /*全選*/
 ```
 ?
 ```
+
 
 # NOTE
 [必讀](https://gitlab.com/ccc110/wp/-/blob/master/11-app/blog/vanillaBlog.html)

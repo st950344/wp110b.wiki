@@ -22,7 +22,5 @@
 ### [week17_0610](week17)  
 
 # 總整理 
-### [HTML](html)  
-### [CSS](CSS)  
 ### [Markdown](markdown)  
 ### [Git](Git)  

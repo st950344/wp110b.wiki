@@ -32,7 +32,7 @@ document.querySelectorAll('選擇器');  /*全選*/
 ```
 let 變數 = / 正規表達式 /
 ``` 
-![正規表達式](https://github.com/st950344/wp110b/raw/master/picture/week10/1_regex.jpg)
+![正規表達式](https://github.com/st950344/wp110b/raw/master/picture/week14/1_regex.jpg)
 > 通常與```字串.match(變數)```一起使用。
 
 

@@ -1,4 +1,5 @@
 # 應用
+期中報告說明
 + 訂餐系統
 + 表單
 + 報表
@@ -23,4 +24,6 @@ IC設計
 > 龍頭：聯發科
 
 # NOTE
-[推薦YT](https://www.youtube.com/channel/UCXRALIPCxlW6iJn0ufhfl9A)
+1. [推薦YT](https://www.youtube.com/channel/UCXRALIPCxlW6iJn0ufhfl9A)
+2. [AIVA](https://www.aiva.ai/)：AI作曲。
+3. [論文_循環神經](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)：給AI什麼便會產生什麼。

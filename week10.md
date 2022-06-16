@@ -111,7 +111,7 @@ const 變數;
 ## 特殊
 字串模板。
 ```
-`字串`
+`${字串}`
 ```
 ![console2](https://github.com/st950344/wp110b/raw/master/picture/week10/3_console2.jpg) 
 > 可添加變數
